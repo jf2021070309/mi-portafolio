@@ -143,6 +143,10 @@ body {
 }
 
 /* Admin Modal & Mobile Responsive */
+.admin-modal-box {
+    display: block !important;
+}
+
 .admin-grid {
     display: grid;
     grid-template-columns: 1fr 1.4fr;
@@ -1070,7 +1074,9 @@ section {
 
 .carousel-slide img {
     max-width: 100%;
-    max-height: 100%;
+    max-height: 75vh;
+    width: auto;
+    height: auto;
     object-fit: contain;
     border-radius: 15px;
     box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
