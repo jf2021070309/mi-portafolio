@@ -1,12 +1,21 @@
 // Initialize AOS (Animate On Scroll)
 AOS.init({
-    duration: 1000,
-    once: true,
-    offset: 100
+    duration: 750,
+    once: false,
+    mirror: true,
+    offset: 60
 });
 
-// Navbar scroll effect
+// Navbar & Scroll Progress effect
 window.addEventListener('scroll', function () {
+    const scrollProgress = document.getElementById('scrollProgress');
+    if (scrollProgress) {
+        const scrollTop = window.scrollY;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+        scrollProgress.style.width = progress + '%';
+    }
+
     const navbar = document.getElementById('mainNav');
     if (window.scrollY > 50) {
         navbar.style.background = 'rgba(10, 10, 15, 0.98)';
@@ -212,6 +221,65 @@ console.log('Portfolio loaded successfully! 🚀');
 
 // Project data
 const projectsData = {
+    platinium: {
+        title: "Desarrollador de Software | Hotel Platinium",
+        subtitle: "Abril. 2026 – Junio",
+        award: "🏨 Sistema Web de Gestión Hotelera",
+        description: "Desarrollé el sistema web para la gestión integral de reservas, control de disponibilidad de habitaciones en tiempo real y registro de huéspedes.",
+        details: "Plataforma web diseñada para optimizar la operación diaria del Hotel Platinium, centralizando el calendario de reservas, el estado de habitaciones en tiempo real y el historial de huéspedes.",
+        features: [
+            "Gestión integral de reservas",
+            "Control de disponibilidad de habitaciones en tiempo real",
+            "Registro y seguimiento de huéspedes"
+        ],
+        technologies: ["Sistema Web", "Tiempo Real", "Reservas"],
+        images: [
+            "img/platinium/platinium1.png",
+            "img/platinium/platinium2.png",
+            "img/platinium/platinium3.png",
+            "img/platinium/platinium4.png",
+            "img/platinium/platinium5.png",
+            "img/platinium/platinium6.png"
+        ]
+    },
+    surgas: {
+        title: "Analista Funcional de Sistemas y QA Junior | SurGas",
+        subtitle: "Feb. 2026 – Presente",
+        award: "📱 Ecosistema Móvil y Web en Tiempo Real",
+        description: "Colaboré en el análisis funcional y QA para el ecosistema móvil y web de pedidos en tiempo real (Cliente, Conductor y Operadora).",
+        details: "Participación activa en el levantamiento de requerimientos, validación de flujos y aseguramiento de calidad (QA) entre las aplicaciones de Cliente, Conductor y Operadora.",
+        features: [
+            "Análisis funcional de flujos de pedidos en tiempo real",
+            "Pruebas QA en aplicaciones móviles y web",
+            "Validación integral entre Cliente, Conductor y Operadora"
+        ],
+        technologies: ["Análisis Funcional", "QA", "Web & Móvil"],
+        images: [
+            "img/surgas/surgas1.png",
+            "img/surgas/surgas2.png",
+            "img/surgas/surgas3.png",
+            "img/surgas/surgas4.png"
+        ]
+    },
+    asistencia: {
+        title: "Gestión de Asistencia y Personal (ZKTeco)",
+        subtitle: "Plataforma Local con Integración Biométrica",
+        award: "⏱️ Control de Asistencia Biométrico",
+        description: "Plataforma local para la gestión de asistencia y personal con integración a relojes biométricos ZKTeco.",
+        details: "Sistema local orientado al control de marcaciones, horarios y administración de personal mediante sincronización directa con dispositivos biométricos ZKTeco.",
+        features: [
+            "Integración directa con relojes biométricos ZKTeco",
+            "Gestión de personal y horarios",
+            "Control y reporte de asistencia"
+        ],
+        technologies: ["ZKTeco", "Biometría", "Asistencia"],
+        images: [
+            "img/asistencia/asistencia1.png",
+            "img/asistencia/asistencia2.png",
+            "img/asistencia/asistencia3.png",
+            "img/asistencia/asistencia4.png"
+        ]
+    },
     softvet: {
         title: "Sistema Administrativo SoftVet",
         subtitle: "Sistema de escritorio en C# (.NET Framework) con SQL Server",

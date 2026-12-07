@@ -21,6 +21,7 @@
 }
 
 html {
+    font-size: 11.5px;
     scroll-behavior: smooth;
 }
 
@@ -78,18 +79,30 @@ body {
     color: var(--text-primary) !important;
 }
 
+/* Scroll Progress Bar */
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background: var(--gradient-3);
+    z-index: 9999;
+    transition: width 0.1s ease-out;
+}
+
 /* Section Styling */
 section {
-    padding: 100px 0;
+    padding: 65px 0;
     position: relative;
 }
 
 .section-header {
-    margin-bottom: 60px;
+    margin-bottom: 40px;
 }
 
 .section-title {
-    font-size: 3rem;
+    font-size: 2.4rem;
     font-weight: 800;
     background: var(--gradient-3);
     -webkit-background-clip: text;
