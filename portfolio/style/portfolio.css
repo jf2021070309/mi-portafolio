@@ -142,6 +142,32 @@ body {
     border-color: var(--primary);
 }
 
+/* Admin Modal & Mobile Responsive */
+.admin-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 1.5rem;
+}
+
+@media (max-width: 991px) {
+    .navbar-collapse {
+        background: rgba(10, 10, 15, 0.98);
+        padding: 1rem;
+        border-radius: 12px;
+        margin-top: 0.75rem;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .navbar-nav {
+        gap: 0.35rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .admin-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 /* Scroll Progress Bar */
 .highlights-grid {
     display: grid;
