@@ -280,6 +280,160 @@ const projectsData = {
             "img/asistencia/asistencia4.png"
         ]
     },
+    appClienteSurgas: {
+        title: "App Cliente SurGas",
+        subtitle: "Aplicación Móvil de Pedidos",
+        award: "📱 Ecosistema SurGas",
+        description: "Aplicación móvil para clientes enfocada en la solicitud de pedidos de gas en tiempo real y seguimiento de entregas.",
+        details: "Parte del ecosistema móvil y web de SurGas, permitiendo a los clientes realizar pedidos de forma rápida, visualizar el estado de su solicitud y hacer seguimiento en tiempo real.",
+        features: [
+            "Registro y gestión de pedidos en tiempo real",
+            "Seguimiento del estado de entrega",
+            "Integración con el panel de operadoras y conductores"
+        ],
+        technologies: ["Móvil", "Pedidos", "Tiempo Real"],
+        images: [
+            "img/app cliente surgas/cliente1.png",
+            "img/app cliente surgas/cliente2.png",
+            "img/app cliente surgas/cliente3.png",
+            "img/app cliente surgas/cliente4.png",
+            "img/app cliente surgas/cliente5.png"
+        ]
+    },
+    appConductorSurgas: {
+        title: "App Conductor SurGas",
+        subtitle: "Aplicación Móvil para Repartidores",
+        award: "🚚 Ecosistema SurGas",
+        description: "Aplicación móvil para repartidores con gestión de rutas, recepción de pedidos asignados y actualización de estados.",
+        details: "Herramienta móvil diseñada para los conductores de SurGas, facilitando la recepción de órdenes, navegación y confirmación de entregas en tiempo real.",
+        features: [
+            "Recepción de pedidos asignados en tiempo real",
+            "Gestión de rutas y estados de entrega",
+            "Sincronización continua con el panel web"
+        ],
+        technologies: ["Móvil", "Rutas", "Tiempo Real"],
+        images: [
+            "img/app conductor surgas/conductor1.png",
+            "img/app conductor surgas/conductor2.png",
+            "img/app conductor surgas/conductor3.png",
+            "img/app conductor surgas/conductor4.png"
+        ]
+    },
+    panelWebSurgas: {
+        title: "Panel Web SurGas",
+        subtitle: "Plataforma Web de Operaciones",
+        award: "🖥️ Ecosistema SurGas",
+        description: "Panel administrativo web para operadoras con monitoreo de pedidos, asignación de conductores y control operativo.",
+        details: "Centro de control web utilizado por las operadoras para supervisar pedidos entrantes, asignar repartidores disponibles y monitorear la operación en tiempo real.",
+        features: [
+            "Monitoreo de pedidos en tiempo real",
+            "Asignación de conductores y despacho",
+            "Control operativo centralizado"
+        ],
+        technologies: ["Panel Web", "Operaciones", "Tiempo Real"],
+        images: [
+            "img/panel web surgas/panel1.png",
+            "img/panel web surgas/panel2.png",
+            "img/panel web surgas/panel3.png",
+            "img/panel web surgas/panel4.png"
+        ]
+    },
+    zelo: {
+        title: "Zelo | Landing & Página Web",
+        subtitle: "Proyecto Freelance",
+        award: "🌐 Desarrollo Web & Landing Page",
+        description: "Proyecto freelance enfocado en el diseño y desarrollo de landing page y sitio web moderno y responsivo.",
+        details: "Desarrollo integral de presencia digital para Zelo, priorizando diseño atractivo, velocidad de carga y experiencia de usuario en dispositivos móviles y escritorio.",
+        features: [
+            "Diseño responsivo adaptado a móviles y escritorio",
+            "Landing page orientada a conversión",
+            "Optimización de rendimiento y estructura web"
+        ],
+        technologies: ["Freelance", "Landing Page", "Web"],
+        images: [
+            "img/zelo/zelo1.png",
+            "img/zelo/zelo2.png",
+            "img/zelo/zelo3.png",
+            "img/zelo/zelo4.png"
+        ]
+    },
+    rocaPartida: {
+        title: "Roca Partida | Landing & Página Web",
+        subtitle: "Proyecto Freelance",
+        award: "🌐 Desarrollo Web & Landing Page",
+        description: "Proyecto freelance para el desarrollo de landing page y página web corporativa optimizada para conversión.",
+        details: "Sitio web y landing page desarrollado a medida para Roca Partida, destacando servicios, identidad visual y contacto directo con clientes.",
+        features: [
+            "Landing page y sitio web corporativo",
+            "Diseño moderno y adaptable",
+            "Enfoque en experiencia de usuario y contacto"
+        ],
+        technologies: ["Freelance", "Landing Page", "Web"],
+        images: [
+            "img/roca partida/roca1.png",
+            "img/roca partida/roca2.png",
+            "img/roca partida/roca3.png",
+            "img/roca partida/roca4.png"
+        ]
+    },
+    pagoSeguro: {
+        title: "Pago Seguro | App Móvil",
+        subtitle: "Notificación y Validación de Pagos",
+        award: "🔒 Seguridad Financiera Móvil",
+        description: "Aplicación móvil que notifica pagos del jefe hacia los empleados en tiempo real, mitigando pagos falsos.",
+        details: "Solución móvil orientada a garantizar la autenticidad de los abonos realizados por empleadores a sus trabajadores mediante notificaciones verificadas y registro de transacciones.",
+        features: [
+            "Notificaciones en tiempo real de pagos confirmados",
+            "Mitigación de comprobantes o pagos falsos",
+            "Historial y verificación directa para empleados"
+        ],
+        technologies: ["App Móvil", "Notificaciones", "Seguridad"],
+        images: [
+            "img/pago seguro/pago1.png",
+            "img/pago seguro/pago2.png",
+            "img/pago seguro/pago3.png",
+            "img/pago seguro/pago4.png"
+        ]
+    },
+    radioXero: {
+        title: "Radio Xero | PWA",
+        subtitle: "Progressive Web App (Android & iOS)",
+        award: "📻 Radio en Vivo Multiplataforma",
+        description: "Aplicación web progresiva (PWA) instalable mediante acceso directo en Android e iOS para escuchar la radio en vivo.",
+        details: "PWA diseñada para brindar acceso inmediato a la transmisión de radio desde la pantalla de inicio de cualquier dispositivo Android o iOS sin pasar por tiendas de aplicaciones.",
+        features: [
+            "Instalación mediante acceso directo en Android e iOS",
+            "Reproducción de audio en vivo",
+            "Interfaz ligera y responsiva tipo app nativa"
+        ],
+        technologies: ["PWA", "Android & iOS", "Streaming"],
+        images: [
+            "img/radioxero/radioxero1.png",
+            "img/radioxero/radioxero2.png",
+            "img/radioxero/radioxero3.png",
+            "img/radioxero/radioxero4.png"
+        ]
+    },
+    botVideo: {
+        title: "Bot de Videos | n8n & Telegram",
+        subtitle: "Flujo Automatizado Multiplataforma",
+        award: "🤖 Automatización de Contenido",
+        description: "Flujo automatizado en n8n: envías un enlace por Telegram y procesa, convierte, edita y publica el video en TikTok, YouTube, Facebook e Instagram.",
+        details: "Pipeline completo de automatización orquestado en n8n que recibe enlaces de videos musicales vía bot de Telegram, realiza descarga, conversión y edición automática, y distribuye el contenido en múltiples redes sociales sin intervención manual.",
+        features: [
+            "Disparador por bot de Telegram mediante enlace",
+            "Procesamiento, conversión y edición automática de video",
+            "Publicación automática en TikTok, YouTube, Facebook e Instagram"
+        ],
+        technologies: ["n8n", "Telegram", "Automatización"],
+        images: [
+            "img/bot-video/botvideo1.png",
+            "img/bot-video/botvideo2.png",
+            "img/bot-video/botvideo3.png",
+            "img/bot-video/botvideo4.png",
+            "img/bot-video/botvideo5.png"
+        ]
+    },
     softvet: {
         title: "Sistema Administrativo SoftVet",
         subtitle: "Sistema de escritorio en C# (.NET Framework) con SQL Server",
@@ -482,3 +636,193 @@ document.addEventListener('keydown', (e) => {
         changeSlide(1);
     }
 });
+
+
+// ========== ADMIN CRUD FUNCTIONALITY ==========
+const DEFAULT_PROJECTS_DATA = JSON.parse(JSON.stringify(projectsData));
+let adminImages = [];
+
+(function initAdminStorage() {
+    const saved = localStorage.getItem('portfolioProjectsData');
+    if (saved) {
+        try {
+            const parsed = JSON.parse(saved);
+            Object.keys(projectsData).forEach(k => delete projectsData[k]);
+            Object.assign(projectsData, parsed);
+            renderProjectsGrid();
+        } catch (e) {
+            console.error('Error loading saved projects:', e);
+        }
+    }
+})();
+
+function saveProjectsToStorage() {
+    localStorage.setItem('portfolioProjectsData', JSON.stringify(projectsData));
+    renderProjectsGrid();
+}
+
+function renderProjectsGrid() {
+    const grid = document.querySelector('.projects-grid');
+    if (!grid) return;
+    grid.innerHTML = '';
+    Object.entries(projectsData).forEach(([id, proj], idx) => {
+        const imgSrc = (proj.images && proj.images[0]) ? proj.images[0] : 'img/hero-image.jpg';
+        const tagsHtml = (proj.technologies || []).slice(0, 3).map(t => `<span class="tag">${t}</span>`).join('');
+        const card = document.createElement('div');
+        card.className = 'project-card';
+        card.setAttribute('data-aos', 'fade-up');
+        card.setAttribute('data-aos-delay', String(((idx % 3) + 1) * 100));
+        card.setAttribute('data-project', id);
+        card.innerHTML = `
+            <div class="project-image">
+                <img src="${imgSrc}" alt="${proj.title}">
+                <div class="project-overlay">
+                    <a href="#" class="project-link" onclick="openProjectModal('${id}'); return false;"><i class="fas fa-eye"></i></a>
+                </div>
+            </div>
+            <div class="project-content">
+                <h3>${proj.title}</h3>
+                <p>${proj.description}</p>
+                <div class="project-tags">${tagsHtml}</div>
+            </div>
+        `;
+        grid.appendChild(card);
+    });
+    if (typeof AOS !== 'undefined') AOS.refresh();
+}
+
+function openAdminModal() {
+    document.getElementById('adminModal').style.display = 'flex';
+    document.body.style.overflow = 'hidden';
+    renderAdminProjectList();
+    newAdminProject();
+}
+
+function closeAdminModal() {
+    document.getElementById('adminModal').style.display = 'none';
+    document.body.style.overflow = '';
+}
+
+function renderAdminProjectList() {
+    const list = document.getElementById('adminProjectList');
+    list.innerHTML = '';
+    Object.entries(projectsData).forEach(([id, proj]) => {
+        const row = document.createElement('div');
+        row.style.cssText = 'display:flex;justify-content:space-between;align-items:center;padding:0.5rem 0.75rem;background:rgba(255,255,255,0.05);border-radius:8px;gap:0.5rem;';
+        row.innerHTML = `
+            <span style="font-size:0.85rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${proj.title}</span>
+            <div style="display:flex;gap:0.3rem;flex-shrink:0;">
+                <button type="button" class="btn btn-sm btn-outline-custom" onclick="editAdminProject('${id}')" style="padding:0.2rem 0.5rem;"><i class="fas fa-edit"></i></button>
+                <button type="button" class="btn btn-sm btn-outline-custom" onclick="deleteAdminProject('${id}')" style="padding:0.2rem 0.5rem;border-color:#ef4444;color:#ef4444;"><i class="fas fa-trash"></i></button>
+            </div>
+        `;
+        list.appendChild(row);
+    });
+}
+
+function newAdminProject() {
+    document.getElementById('adminProjectId').value = '';
+    document.getElementById('adminTitle').value = '';
+    document.getElementById('adminSubtitle').value = '';
+    document.getElementById('adminDescription').value = '';
+    document.getElementById('adminTags').value = '';
+    adminImages = [];
+    renderAdminImageList();
+}
+
+function editAdminProject(id) {
+    const proj = projectsData[id];
+    if (!proj) return;
+    document.getElementById('adminProjectId').value = id;
+    document.getElementById('adminTitle').value = proj.title || '';
+    document.getElementById('adminSubtitle').value = proj.subtitle || '';
+    document.getElementById('adminDescription').value = proj.description || '';
+    document.getElementById('adminTags').value = (proj.technologies || []).join(', ');
+    adminImages = [...(proj.images || [])];
+    renderAdminImageList();
+}
+
+function handleAdminImageUpload(event) {
+    const files = Array.from(event.target.files || []);
+    files.forEach(file => {
+        const reader = new FileReader();
+        reader.onload = e => {
+            adminImages.push(e.target.result);
+            renderAdminImageList();
+        };
+        reader.readAsDataURL(file);
+    });
+    event.target.value = '';
+}
+
+function renderAdminImageList() {
+    const list = document.getElementById('adminImageList');
+    list.innerHTML = '';
+    adminImages.forEach((src, idx) => {
+        const item = document.createElement('div');
+        item.style.cssText = 'display:flex;align-items:center;justify-content:space-between;background:rgba(255,255,255,0.05);padding:0.35rem 0.5rem;border-radius:6px;gap:0.5rem;';
+        item.innerHTML = `
+            <div style="display:flex;align-items:center;gap:0.5rem;overflow:hidden;">
+                <img src="${src}" style="width:36px;height:28px;object-fit:cover;border-radius:4px;">
+                <span style="font-size:0.75rem;opacity:0.8;">Imagen ${idx + 1}</span>
+            </div>
+            <div style="display:flex;gap:0.25rem;">
+                <button type="button" class="btn btn-sm btn-outline-custom" onclick="moveAdminImage(${idx}, -1)" style="padding:0.1rem 0.4rem;">↑</button>
+                <button type="button" class="btn btn-sm btn-outline-custom" onclick="moveAdminImage(${idx}, 1)" style="padding:0.1rem 0.4rem;">↓</button>
+                <button type="button" class="btn btn-sm btn-outline-custom" onclick="removeAdminImage(${idx})" style="padding:0.1rem 0.4rem;color:#ef4444;">×</button>
+            </div>
+        `;
+        list.appendChild(item);
+    });
+}
+
+function moveAdminImage(idx, dir) {
+    const target = idx + dir;
+    if (target < 0 || target >= adminImages.length) return;
+    [adminImages[idx], adminImages[target]] = [adminImages[target], adminImages[idx]];
+    renderAdminImageList();
+}
+
+function removeAdminImage(idx) {
+    adminImages.splice(idx, 1);
+    renderAdminImageList();
+}
+
+function saveAdminProject(event) {
+    event.preventDefault();
+    let id = document.getElementById('adminProjectId').value;
+    if (!id) id = 'proj_' + Date.now();
+    const existing = projectsData[id] || {};
+    const tags = document.getElementById('adminTags').value.split(',').map(s => s.trim()).filter(Boolean);
+    projectsData[id] = {
+        title: document.getElementById('adminTitle').value.trim(),
+        subtitle: document.getElementById('adminSubtitle').value.trim(),
+        award: existing.award || '🚀 Proyecto Destacado',
+        description: document.getElementById('adminDescription').value.trim(),
+        details: existing.details || document.getElementById('adminDescription').value.trim(),
+        features: existing.features || [],
+        technologies: tags,
+        images: [...adminImages]
+    };
+    saveProjectsToStorage();
+    renderAdminProjectList();
+    newAdminProject();
+}
+
+function deleteAdminProject(id) {
+    if (!confirm('¿Eliminar este proyecto?')) return;
+    delete projectsData[id];
+    saveProjectsToStorage();
+    renderAdminProjectList();
+    newAdminProject();
+}
+
+function resetAdminProjects() {
+    if (!confirm('¿Restaurar los proyectos predeterminados?')) return;
+    localStorage.removeItem('portfolioProjectsData');
+    Object.keys(projectsData).forEach(k => delete projectsData[k]);
+    Object.assign(projectsData, JSON.parse(JSON.stringify(DEFAULT_PROJECTS_DATA)));
+    renderProjectsGrid();
+    renderAdminProjectList();
+    newAdminProject();
+}

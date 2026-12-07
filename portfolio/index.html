@@ -41,6 +41,7 @@
                     <li class="nav-item"><a class="nav-link" href="#projects">Proyectos</a></li>
                     <li class="nav-item"><a class="nav-link" href="#experience">Experiencia</a></li>
                     <li class="nav-item"><a class="nav-link" href="#contact">Contacto</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#" onclick="openAdminModal(); return false;"><i class="fas fa-user-shield"></i> Admin</a></li>
                 </ul>
             </div>
         </div>
@@ -142,30 +143,30 @@
                                 <span><strong>Edad:</strong> 22 años</span>
                             </div>
                         </div>
-
-                        <div class="highlights-grid">
-                            <div class="highlight-card" data-aos="zoom-in" data-aos-delay="100">
-                                <i class="fas fa-laptop-code"></i>
-                                <h4>Desarrollo de Software</h4>
-                                <p>Aprendizaje continuo en tecnologías frontend y backend modernas</p>
-                            </div>
-                            <div class="highlight-card" data-aos="zoom-in" data-aos-delay="200">
-                                <i class="fas fa-brain"></i>
-                                <h4>Pensamiento Analítico</h4>
-                                <p>Enfoque sistemático para resolver problemas complejos</p>
-                            </div>
-                            <div class="highlight-card" data-aos="zoom-in" data-aos-delay="300">
-                                <i class="fas fa-users"></i>
-                                <h4>Trabajo en Equipo</h4>
-                                <p>Excelente colaboración y comunicación en proyectos grupales</p>
-                            </div>
-                            <div class="highlight-card" data-aos="zoom-in" data-aos-delay="400">
-                                <i class="fas fa-chart-line"></i>
-                                <h4>Crecimiento Profesional</h4>
-                                <p>Búsqueda activa de prácticas preprofesionales</p>
-                            </div>
-                        </div>
                     </div>
+                </div>
+            </div>
+
+            <div class="highlights-grid mt-4">
+                <div class="highlight-card" data-aos="zoom-in" data-aos-delay="100">
+                    <i class="fas fa-laptop-code"></i>
+                    <h4>Desarrollo de Software</h4>
+                    <p>Aprendizaje continuo en tecnologías frontend y backend modernas</p>
+                </div>
+                <div class="highlight-card" data-aos="zoom-in" data-aos-delay="200">
+                    <i class="fas fa-brain"></i>
+                    <h4>Pensamiento Analítico</h4>
+                    <p>Enfoque sistemático para resolver problemas complejos</p>
+                </div>
+                <div class="highlight-card" data-aos="zoom-in" data-aos-delay="300">
+                    <i class="fas fa-users"></i>
+                    <h4>Trabajo en Equipo</h4>
+                    <p>Excelente colaboración y comunicación en proyectos grupales</p>
+                </div>
+                <div class="highlight-card" data-aos="zoom-in" data-aos-delay="400">
+                    <i class="fas fa-chart-line"></i>
+                    <h4>Crecimiento Profesional</h4>
+                    <p>Desarrollo constante de soluciones reales y escalables</p>
                 </div>
             </div>
 
@@ -211,188 +212,79 @@
                 </p>
             </div>
 
-            <div class="skills-categories">
-                <!-- Frontend -->
-                <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
-                    <div class="category-header">
-                        <i class="fas fa-palette"></i>
-                        <h3>Frontend</h3>
+            <div class="stack-grid">
+                <div class="stack-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stack-card-header">
+                        <i class="fas fa-code"></i>
+                        <h3>Lenguajes &amp; Frontend</h3>
                     </div>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="fab fa-html5"></i>
-                            <span>HTML</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-css3-alt"></i>
-                            <span>CSS</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-js"></i>
-                            <span>JavaScript</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-react"></i>
-                            <span>React</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-vuejs"></i>
-                            <span>Vue.js</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-bootstrap"></i>
-                            <span>Bootstrap</span>
-                        </div>
+                    <div class="stack-pills">
+                        <span class="stack-pill"><i class="fab fa-python"></i> Python</span>
+                        <span class="stack-pill"><i class="fab fa-js"></i> JavaScript</span>
+                        <span class="stack-pill">TypeScript</span>
+                        <span class="stack-pill"><i class="fab fa-php"></i> PHP</span>
+                        <span class="stack-pill">C#</span>
+                        <span class="stack-pill"><i class="fab fa-java"></i> Java</span>
+                        <span class="stack-pill">Dart</span>
+                        <span class="stack-pill"><i class="fab fa-html5"></i> HTML5</span>
+                        <span class="stack-pill"><i class="fab fa-css3-alt"></i> CSS3</span>
+                        <span class="stack-pill"><i class="fab fa-react"></i> React</span>
+                        <span class="stack-pill"><i class="fab fa-vuejs"></i> Vue.js</span>
+                        <span class="stack-pill">Lovable</span>
                     </div>
                 </div>
 
-                <!-- Backend -->
-                <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
-                    <div class="category-header">
+                <div class="stack-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stack-card-header">
                         <i class="fas fa-server"></i>
-                        <h3>Backend</h3>
+                        <h3>Backend &amp; Bases de Datos</h3>
                     </div>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="fab fa-python"></i>
-                            <span>Python</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-code"></i>
-                            <span>C#</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-java"></i>
-                            <span>Java</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-php"></i>
-                            <span>PHP</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-node-js"></i>
-                            <span>Node.js</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-flask"></i>
-                            <span>Flask</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-fire"></i>
-                            <span>Django</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-code-branch"></i>
-                            <span>ASP.NET</span>
-                        </div>
+                    <div class="stack-pills">
+                        <span class="stack-pill"><i class="fab fa-node-js"></i> Node.js</span>
+                        <span class="stack-pill">Express</span>
+                        <span class="stack-pill">Flask</span>
+                        <span class="stack-pill">FastAPI</span>
+                        <span class="stack-pill">Django</span>
+                        <span class="stack-pill">ASP.NET Core</span>
+                        <span class="stack-pill">MySQL</span>
+                        <span class="stack-pill">SQL Server</span>
+                        <span class="stack-pill">Redis</span>
+                        <span class="stack-pill">MongoDB</span>
+                        <span class="stack-pill">Firebase</span>
+                        <span class="stack-pill">Supabase</span>
                     </div>
                 </div>
 
-                <!-- Databases -->
-                <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
-                    <div class="category-header">
-                        <i class="fas fa-database"></i>
-                        <h3>Bases de Datos</h3>
-                    </div>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="fas fa-database"></i>
-                            <span>MySQL</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-database"></i>
-                            <span>SQL Server</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-leaf"></i>
-                            <span>MongoDB</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-fire"></i>
-                            <span>Firebase</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-database"></i>
-                            <span>Supabase</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Cloud & DevOps -->
-                <div class="skill-category" data-aos="fade-up" data-aos-delay="400">
-                    <div class="category-header">
+                <div class="stack-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stack-card-header">
                         <i class="fas fa-cloud"></i>
-                        <h3>Cloud & DevOps</h3>
+                        <h3>Cloud, DevOps &amp; Automatización</h3>
                     </div>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="fab fa-microsoft"></i>
-                            <span>Azure</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-aws"></i>
-                            <span>AWS</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-docker"></i>
-                            <span>Docker</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-code-branch"></i>
-                            <span>Terraform</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-linux"></i>
-                            <span>Linux</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-github"></i>
-                            <span>CI/CD</span>
-                        </div>
+                    <div class="stack-pills">
+                        <span class="stack-pill">VPS</span>
+                        <span class="stack-pill"><i class="fab fa-docker"></i> Docker</span>
+                        <span class="stack-pill">Terraform</span>
+                        <span class="stack-pill"><i class="fab fa-aws"></i> AWS</span>
+                        <span class="stack-pill"><i class="fab fa-microsoft"></i> Azure</span>
+                        <span class="stack-pill"><i class="fab fa-linux"></i> Linux</span>
+                        <span class="stack-pill"><i class="fab fa-github"></i> CI/CD (GitHub Actions)</span>
+                        <span class="stack-pill">Power Automate</span>
+                        <span class="stack-pill">n8n</span>
+                        <span class="stack-pill">Playwright</span>
+                        <span class="stack-pill">Chatbots / IA</span>
                     </div>
                 </div>
 
-                <!-- Soft Skills -->
-                <div class="skill-category" data-aos="fade-up" data-aos-delay="500">
-                    <div class="category-header">
-                        <i class="fas fa-handshake"></i>
-                        <h3>Habilidades Blandas</h3>
+                <div class="stack-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="stack-card-header">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h3>Móvil, Videojuegos &amp; Gestión</h3>
                     </div>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="fas fa-users"></i>
-                            <span>Trabajo en Equipo</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-clock"></i>
-                            <span>Puntualidad</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-handshake"></i>
-                            <span>Compromiso</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-sync-alt"></i>
-                            <span>Adaptabilidad</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Languages -->
-                <div class="skill-category" data-aos="fade-up" data-aos-delay="600">
-                    <div class="category-header">
-                        <i class="fas fa-language"></i>
-                        <h3>Idiomas</h3>
-                    </div>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="fas fa-flag"></i>
-                            <span>Español (Nativo)</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-flag-usa"></i>
-                            <span>Inglés (Intermedio)</span>
-                        </div>
+                    <div class="stack-pills">
+                        <span class="stack-pill">Flutter</span>
+                        <span class="stack-pill">Godot Engine</span>
+                        <span class="stack-pill"><i class="fab fa-jira"></i> Jira</span>
+                        <span class="stack-pill"><i class="fab fa-trello"></i> Trello</span>
                     </div>
                 </div>
             </div>
@@ -428,25 +320,6 @@
                     </div>
                 </div>
 
-                <div class="project-card" data-aos="fade-up" data-aos-delay="200" data-project="surgas">
-                    <div class="project-image">
-                        <img src="img/surgas/surgas1.png" alt="Analista Funcional de Sistemas y QA Junior | SurGas">
-                        <div class="project-overlay">
-                            <a href="#" class="project-link" onclick="openProjectModal('surgas'); return false;"><i
-                                    class="fas fa-eye"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Analista Funcional de Sistemas y QA Junior | SurGas</h3>
-                        <p style="font-size:0.85rem;color:var(--primary);margin-bottom:0.5rem;">Feb. 2026 – Presente</p>
-                        <p>Colaboré en el análisis funcional y QA para el ecosistema móvil y web de pedidos en tiempo real (Cliente, Conductor y Operadora).</p>
-                        <div class="project-tags">
-                            <span class="tag">Análisis Funcional</span>
-                            <span class="tag">QA</span>
-                            <span class="tag">Web & Móvil</span>
-                        </div>
-                    </div>
-                </div>
 
                 <div class="project-card" data-aos="fade-up" data-aos-delay="300" data-project="asistencia">
                     <div class="project-image">
@@ -463,6 +336,158 @@
                             <span class="tag">ZKTeco</span>
                             <span class="tag">Biometría</span>
                             <span class="tag">Asistencia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100" data-project="appClienteSurgas">
+                    <div class="project-image">
+                        <img src="img/app cliente surgas/cliente1.png" alt="App Cliente SurGas">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" onclick="openProjectModal('appClienteSurgas'); return false;"><i
+                                    class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>App Cliente SurGas</h3>
+                        <p>Aplicación móvil para clientes enfocada en la solicitud de pedidos de gas en tiempo real y seguimiento de entregas.</p>
+                        <div class="project-tags">
+                            <span class="tag">Móvil</span>
+                            <span class="tag">Pedidos</span>
+                            <span class="tag">Tiempo Real</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200" data-project="appConductorSurgas">
+                    <div class="project-image">
+                        <img src="img/app conductor surgas/conductor1.png" alt="App Conductor SurGas">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" onclick="openProjectModal('appConductorSurgas'); return false;"><i
+                                    class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>App Conductor SurGas</h3>
+                        <p>Aplicación móvil para repartidores con gestión de rutas, recepción de pedidos asignados y actualización de estados.</p>
+                        <div class="project-tags">
+                            <span class="tag">Móvil</span>
+                            <span class="tag">Rutas</span>
+                            <span class="tag">Tiempo Real</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="300" data-project="panelWebSurgas">
+                    <div class="project-image">
+                        <img src="img/panel web surgas/panel1.png" alt="Panel Web SurGas">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" onclick="openProjectModal('panelWebSurgas'); return false;"><i
+                                    class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Panel Web SurGas</h3>
+                        <p>Panel administrativo web para operadoras con monitoreo de pedidos, asignación de conductores y control operativo.</p>
+                        <div class="project-tags">
+                            <span class="tag">Panel Web</span>
+                            <span class="tag">Operaciones</span>
+                            <span class="tag">Tiempo Real</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100" data-project="zelo">
+                    <div class="project-image">
+                        <img src="img/zelo/zelo1.png" alt="Zelo - Landing & Web Freelance">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" onclick="openProjectModal('zelo'); return false;"><i
+                                    class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Zelo | Landing & Página Web</h3>
+                        <p>Proyecto freelance enfocado en el diseño y desarrollo de landing page y sitio web moderno y responsivo.</p>
+                        <div class="project-tags">
+                            <span class="tag">Freelance</span>
+                            <span class="tag">Landing Page</span>
+                            <span class="tag">Web</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200" data-project="rocaPartida">
+                    <div class="project-image">
+                        <img src="img/roca partida/roca1.png" alt="Roca Partida - Landing & Web Freelance">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" onclick="openProjectModal('rocaPartida'); return false;"><i
+                                    class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Roca Partida | Landing & Página Web</h3>
+                        <p>Proyecto freelance para el desarrollo de landing page y página web corporativa optimizada para conversión.</p>
+                        <div class="project-tags">
+                            <span class="tag">Freelance</span>
+                            <span class="tag">Landing Page</span>
+                            <span class="tag">Web</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="300" data-project="pagoSeguro">
+                    <div class="project-image">
+                        <img src="img/pago seguro/pago1.png" alt="Pago Seguro - App Móvil">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" onclick="openProjectModal('pagoSeguro'); return false;"><i
+                                    class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Pago Seguro | App Móvil</h3>
+                        <p>Aplicación móvil que notifica pagos del jefe hacia los empleados en tiempo real, mitigando pagos falsos.</p>
+                        <div class="project-tags">
+                            <span class="tag">App Móvil</span>
+                            <span class="tag">Notificaciones</span>
+                            <span class="tag">Seguridad</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100" data-project="radioXero">
+                    <div class="project-image">
+                        <img src="img/radioxero/radioxero1.png" alt="Radio Xero - PWA">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" onclick="openProjectModal('radioXero'); return false;"><i
+                                    class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Radio Xero | PWA</h3>
+                        <p>Aplicación web progresiva (PWA) instalable mediante acceso directo en Android e iOS para escuchar la radio en vivo.</p>
+                        <div class="project-tags">
+                            <span class="tag">PWA</span>
+                            <span class="tag">Android & iOS</span>
+                            <span class="tag">Streaming</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200" data-project="botVideo">
+                    <div class="project-image">
+                        <img src="img/bot-video/botvideo1.png" alt="Bot de Videos Automatizado - n8n">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" onclick="openProjectModal('botVideo'); return false;"><i
+                                    class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Bot de Videos | n8n & Telegram</h3>
+                        <p>Flujo automatizado en n8n: envías un enlace por Telegram y procesa, convierte, edita y publica el video en TikTok, YouTube, Facebook e Instagram.</p>
+                        <div class="project-tags">
+                            <span class="tag">n8n</span>
+                            <span class="tag">Telegram</span>
+                            <span class="tag">Automatización</span>
                         </div>
                     </div>
                 </div>
@@ -755,6 +780,52 @@
 
     <!-- Custom JS -->
     <script src="script/portfolio.js"></script>
+    <!-- Admin CRUD Modal -->
+    <div id="adminModal" class="project-modal" style="display:none;">
+        <div class="modal-overlay" onclick="closeAdminModal()"></div>
+        <div class="modal-content-wrapper" style="max-width:950px;width:95%;max-height:90vh;overflow-y:auto;padding:1.5rem;">
+            <button class="modal-close" onclick="closeAdminModal()"><i class="fas fa-times"></i></button>
+            <h2 style="margin-bottom:1rem;font-size:1.5rem;"><i class="fas fa-user-shield"></i> Panel Admin - Proyectos</h2>
+            <div style="display:grid;grid-template-columns:1fr 1.4fr;gap:1.5rem;">
+                <div>
+                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.75rem;">
+                        <h4 style="margin:0;font-size:1rem;">Proyectos</h4>
+                        <button type="button" class="btn btn-sm btn-primary-custom" onclick="newAdminProject()">+ Nuevo</button>
+                    </div>
+                    <div id="adminProjectList" style="display:flex;flex-direction:column;gap:0.5rem;max-height:420px;overflow-y:auto;"></div>
+                    <button type="button" class="btn btn-sm btn-outline-custom mt-3" onclick="resetAdminProjects()" style="width:100%;">Restaurar predeterminados</button>
+                </div>
+                <form id="adminProjectForm" onsubmit="saveAdminProject(event)" style="display:flex;flex-direction:column;gap:0.75rem;">
+                    <input type="hidden" id="adminProjectId">
+                    <div>
+                        <label style="font-size:0.85rem;">Título</label>
+                        <input type="text" id="adminTitle" class="form-control" required style="background:rgba(255,255,255,0.06);color:#fff;border:1px solid rgba(255,255,255,0.15);">
+                    </div>
+                    <div>
+                        <label style="font-size:0.85rem;">Subtítulo / Fecha</label>
+                        <input type="text" id="adminSubtitle" class="form-control" style="background:rgba(255,255,255,0.06);color:#fff;border:1px solid rgba(255,255,255,0.15);">
+                    </div>
+                    <div>
+                        <label style="font-size:0.85rem;">Descripción</label>
+                        <textarea id="adminDescription" rows="3" class="form-control" required style="background:rgba(255,255,255,0.06);color:#fff;border:1px solid rgba(255,255,255,0.15);"></textarea>
+                    </div>
+                    <div>
+                        <label style="font-size:0.85rem;">Etiquetas (separadas por coma)</label>
+                        <input type="text" id="adminTags" class="form-control" placeholder="React, Node.js, Tiempo Real" style="background:rgba(255,255,255,0.06);color:#fff;border:1px solid rgba(255,255,255,0.15);">
+                    </div>
+                    <div>
+                        <label style="font-size:0.85rem;">Subir Imágenes</label>
+                        <input type="file" id="adminImageUpload" multiple accept="image/*" class="form-control" onchange="handleAdminImageUpload(event)" style="background:rgba(255,255,255,0.06);color:#fff;border:1px solid rgba(255,255,255,0.15);">
+                    </div>
+                    <div>
+                        <label style="font-size:0.85rem;">Orden de Imágenes (la 1ra es portada)</label>
+                        <div id="adminImageList" style="display:flex;flex-direction:column;gap:0.4rem;max-height:160px;overflow-y:auto;"></div>
+                    </div>
+                    <button type="submit" class="btn btn-primary-custom mt-2">Guardar Proyecto</button>
+                </form>
+            </div>
+        </div>
+    </div>
 </body>
 
 </html>
