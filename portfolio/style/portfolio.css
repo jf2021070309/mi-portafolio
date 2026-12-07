@@ -166,9 +166,61 @@ body {
     }
 }
 
+html, body {
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
 @media (max-width: 768px) {
     .admin-grid {
         grid-template-columns: 1fr;
+    }
+
+    .hero-section {
+        min-height: auto !important;
+        padding: 80px 0 35px !important;
+        text-align: center;
+    }
+
+    .hero-title {
+        font-size: 2.1rem !important;
+    }
+
+    .hero-subtitle {
+        font-size: 1.15rem !important;
+    }
+
+    .hero-buttons {
+        display: flex;
+        justify-content: center;
+        gap: 0.75rem;
+        flex-wrap: wrap;
+    }
+
+    .hero-buttons .btn {
+        width: auto !important;
+        padding: 0.6rem 1.2rem !important;
+        font-size: 0.9rem !important;
+    }
+
+    .social-links-hero {
+        justify-content: center;
+    }
+
+    .hero-image-container {
+        margin-top: 1.25rem;
+    }
+
+    .hero-image {
+        max-width: 170px !important;
+        height: 170px !important;
+        object-fit: cover;
+        border-radius: 50% !important;
+    }
+
+    .floating-card,
+    .scroll-indicator {
+        display: none !important;
     }
 }
 
