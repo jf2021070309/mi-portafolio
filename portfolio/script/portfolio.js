@@ -1,9 +1,9 @@
 // Initialize AOS (Animate On Scroll)
 AOS.init({
-    duration: 750,
-    once: false,
-    mirror: true,
-    offset: 60
+    duration: 650,
+    once: true,
+    mirror: false,
+    offset: 50
 });
 
 // Navbar & Scroll Progress effect
@@ -716,6 +716,11 @@ function renderProjectsGrid() {
 }
 
 function openAdminModal() {
+    const pass = prompt('Ingresa la contraseña de administrador:');
+    if (pass !== '123456') {
+        if (pass !== null) alert('Contraseña incorrecta');
+        return;
+    }
     document.getElementById('adminModal').style.display = 'flex';
     document.body.style.overflow = 'hidden';
     renderAdminProjectList();
