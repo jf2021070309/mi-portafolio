@@ -436,6 +436,28 @@ const projectsData = {
             "img/bot-video/botvideo5.png"
         ]
     },
+    chatbotMeta: {
+        title: "Chatbot WhatsApp | API Oficial de Meta",
+        subtitle: "Desplegado en producción (+51 972 379 897)",
+        award: "💬 Gestión de Pedidos en WhatsApp",
+        description: "Chatbot de gestión de pedidos en WhatsApp configurado con la API oficial de Meta. Al terminar la conversación con el cliente, notifica al instante al administrador.",
+        details: "Sistema conversacional desplegado en producción (+51 972 379 897) desarrollado con TypeScript y Node.js, usando Redis para manejo rápido de sesiones/estados de conversación y PostgreSQL para persistencia de pedidos, con alerta inmediata al administrador.",
+        features: [
+            "Integración con API Oficial de Meta para WhatsApp",
+            "Gestión de sesiones en tiempo real con Redis y persistencia en PostgreSQL",
+            "Notificación instantánea al administrador al finalizar el pedido"
+        ],
+        technologies: ["TypeScript", "Node.js", "Redis", "PostgreSQL", "Meta API"],
+        images: [
+            "img/chatbot meta/chatbot1.png",
+            "img/chatbot meta/chatbot2.png",
+            "img/chatbot meta/chatbot3.png",
+            "img/chatbot meta/chatbot4.png",
+            "img/chatbot meta/chatbot5.png",
+            "img/chatbot meta/chatbot6.png",
+            "img/chatbot meta/chatbot7.png"
+        ]
+    },
     softvet: {
         title: "Sistema Administrativo SoftVet",
         subtitle: "Sistema de escritorio en C# (.NET Framework) con SQL Server",
